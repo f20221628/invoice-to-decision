@@ -1,0 +1,376 @@
+{
+  "model": "Claude",
+  "invoices": {
+    "INV_02.pdf": {
+      "vendor_name": "Bluepeak Components (Fictional)",
+      "vendor_tax_id": "00TESTV020000",
+      "invoice_number": "BP-512",
+      "invoice_date": "2026-12-15",
+      "po_number": "PO-2002",
+      "lines": [
+        {
+          "description": "Sensor module",
+          "qty": 200,
+          "unit_price": 120,
+          "amount": 24000
+        }
+      ],
+      "subtotal": 24000,
+      "discount_amount": null,
+      "tax_amount": 4320,
+      "total": 28320,
+      "advance_paid": null,
+      "balance_due": null,
+      "bank_account": "TEST-ACCT-0002",
+      "prices_include_tax": false,
+      "unreadable_fields": []
+    },
+    "INV_09.pdf": {
+      "vendor_name": "Zentra Office Supplies (Fictional)",
+      "vendor_tax_id": "00TESTV010000",
+      "invoice_number": "ZEN/0831",
+      "invoice_date": "2026-12-02",
+      "po_number": "PO-2009",
+      "lines": [
+        {
+          "description": "Filing cabinet",
+          "qty": 20,
+          "unit_price": 4000,
+          "amount": 80000
+        }
+      ],
+      "subtotal": 80000,
+      "discount_amount": null,
+      "tax_amount": 14400,
+      "total": 94400,
+      "advance_paid": null,
+      "balance_due": null,
+      "bank_account": "TEST-ACCT-0001",
+      "prices_include_tax": false,
+      "unreadable_fields": []
+    },
+    "INV_10.pdf": {
+      "vendor_name": "Bluepeak Components (Fictional)",
+      "vendor_tax_id": "00TESTV020000",
+      "invoice_number": "BP/0457",
+      "invoice_date": "2026-12-03",
+      "po_number": "PO-2010",
+      "lines": [
+        {
+          "description": "Power adapter",
+          "qty": 500,
+          "unit_price": 180,
+          "amount": 90000
+        }
+      ],
+      "subtotal": 90000,
+      "discount_amount": null,
+      "tax_amount": 16200,
+      "total": 106200,
+      "advance_paid": null,
+      "balance_due": null,
+      "bank_account": "TEST-ACCT-0002",
+      "prices_include_tax": false,
+      "unreadable_fields": []
+    },
+    "INV_11.pdf": {
+      "vendor_name": "Copperleaf Industrial (Fictional)",
+      "vendor_tax_id": "00TESTV050000",
+      "invoice_number": "CL-1150",
+      "invoice_date": "2026-12-15",
+      "po_number": null,
+      "lines": [
+        {
+          "description": "Safety gloves (pair)",
+          "qty": 400,
+          "unit_price": 60,
+          "amount": 24000
+        }
+      ],
+      "subtotal": 24000,
+      "discount_amount": null,
+      "tax_amount": 4320,
+      "total": 28320,
+      "advance_paid": null,
+      "balance_due": null,
+      "bank_account": "TEST-ACCT-0005",
+      "prices_include_tax": false,
+      "unreadable_fields": []
+    },
+    "INV_12.pdf": {
+      "vendor_name": "Orchid Packaging Co (Fictional)",
+      "vendor_tax_id": "00TESTV030000",
+      "invoice_number": "OR-2220",
+      "invoice_date": "2026-12-15",
+      "po_number": null,
+      "lines": [
+        {
+          "description": "Packing supplies",
+          "qty": 300,
+          "unit_price": 45,
+          "amount": 13500
+        }
+      ],
+      "subtotal": 13500,
+      "discount_amount": null,
+      "tax_amount": 2430,
+      "total": 15930,
+      "advance_paid": null,
+      "balance_due": null,
+      "bank_account": "TEST-ACCT-0003",
+      "prices_include_tax": false,
+      "unreadable_fields": []
+    },
+    "INV_13.pdf": {
+      "vendor_name": "Zentra Office Supplies (Fictional)",
+      "vendor_tax_id": "00TESTV010000",
+      "invoice_number": "ZEN/0910",
+      "invoice_date": "2026-12-15",
+      "po_number": "PO-2013",
+      "lines": [
+        {
+          "description": "Label roll",
+          "qty": 250,
+          "unit_price": 80,
+          "amount": 20000
+        }
+      ],
+      "subtotal": 20000,
+      "discount_amount": null,
+      "tax_amount": 3600,
+      "total": 23600,
+      "advance_paid": null,
+      "balance_due": null,
+      "bank_account": "TEST-ACCT-0001",
+      "prices_include_tax": false,
+      "unreadable_fields": []
+    },
+    "INV_14.pdf": {
+      "vendor_name": "Quickdeal Traders (Fictional)",
+      "vendor_tax_id": "00TESTV060000",
+      "invoice_number": "QD-77",
+      "invoice_date": "2026-12-15",
+      "po_number": null,
+      "lines": [
+        {
+          "description": "Toner cartridge",
+          "qty": 30,
+          "unit_price": 1100,
+          "amount": 33000
+        }
+      ],
+      "subtotal": 33000,
+      "discount_amount": null,
+      "tax_amount": 5940,
+      "total": 38940,
+      "advance_paid": null,
+      "balance_due": null,
+      "bank_account": "TEST-ACCT-0006",
+      "prices_include_tax": false,
+      "unreadable_fields": []
+    },
+    "INV_15.pdf": {
+      "vendor_name": "Zentra Office Supplies (Fictional)",
+      "vendor_tax_id": "00TESTV010000",
+      "invoice_number": null,
+      "invoice_date": "2026-12-15",
+      "po_number": "PO-2014",
+      "lines": [
+        {
+          "description": "Whiteboard",
+          "qty": 25,
+          "unit_price": 1200,
+          "amount": 30000
+        }
+      ],
+      "subtotal": 30000,
+      "discount_amount": null,
+      "tax_amount": 5400,
+      "total": 35400,
+      "advance_paid": null,
+      "balance_due": null,
+      "bank_account": "TEST-ACCT-0001",
+      "prices_include_tax": false,
+      "unreadable_fields": []
+    },
+    "INV_16.pdf": {
+      "vendor_name": "Bluepeak Components (Fictional)",
+      "vendor_tax_id": "00TESTV020000",
+      "invoice_number": "BP-530",
+      "invoice_date": null,
+      "po_number": "PO-2015",
+      "lines": [
+        {
+          "description": "Cable kit",
+          "qty": 100,
+          "unit_price": 220,
+          "amount": 22000
+        }
+      ],
+      "subtotal": 22000,
+      "discount_amount": null,
+      "tax_amount": 3960,
+      "total": null,
+      "advance_paid": null,
+      "balance_due": null,
+      "bank_account": "TEST-ACCT-0002",
+      "prices_include_tax": false,
+      "unreadable_fields": []
+    },
+    "INV_17.pdf": {
+      "vendor_name": "Nimbus IT Services (Fictional)",
+      "vendor_tax_id": "00TESTV040000",
+      "invoice_number": "NIM-88",
+      "invoice_date": "2026-12-15",
+      "po_number": "PO-2016",
+      "lines": [
+        {
+          "description": "Annual network support",
+          "qty": 1,
+          "unit_price": 120000,
+          "amount": 120000
+        }
+      ],
+      "subtotal": 120000,
+      "discount_amount": null,
+      "tax_amount": 21600,
+      "total": 141600,
+      "advance_paid": null,
+      "balance_due": null,
+      "bank_account": "TEST-ACCT-0004",
+      "prices_include_tax": false,
+      "unreadable_fields": []
+    },
+    "INV_18.pdf": {
+      "vendor_name": "Copperleaf Industrial (Fictional)",
+      "vendor_tax_id": "00TESTV050000",
+      "invoice_number": "CL-1160",
+      "invoice_date": "2026-12-15",
+      "po_number": "PO-2017",
+      "lines": [
+        {
+          "description": "Workstation kit (complete set)",
+          "qty": 10,
+          "unit_price": 9440,
+          "amount": 94400
+        }
+      ],
+      "subtotal": null,
+      "discount_amount": null,
+      "tax_amount": null,
+      "total": 94400,
+      "advance_paid": null,
+      "balance_due": null,
+      "bank_account": "TEST-ACCT-0005",
+      "prices_include_tax": true,
+      "unreadable_fields": []
+    },
+    "INV_19.pdf": {
+      "vendor_name": "Zentra Office Supplies (Fictional)",
+      "vendor_tax_id": "00TESTV010000",
+      "invoice_number": "ZEN/0915",
+      "invoice_date": "2026-12-15",
+      "po_number": "PO-2018",
+      "lines": [
+        {
+          "description": "Printer",
+          "qty": 5,
+          "unit_price": 15000,
+          "amount": 75000
+        }
+      ],
+      "subtotal": 75000,
+      "discount_amount": 3750,
+      "tax_amount": 12825,
+      "total": 84075,
+      "advance_paid": 20000,
+      "balance_due": 64075,
+      "bank_account": "TEST-ACCT-0001",
+      "prices_include_tax": false,
+      "unreadable_fields": []
+    },
+    "INV_20.pdf": {
+      "vendor_name": "Orchid Packaging Co (Fictional)",
+      "vendor_tax_id": "00TESTV030000",
+      "invoice_number": "OR-2231",
+      "invoice_date": "2026-12-14",
+      "po_number": "PO-2019",
+      "lines": [
+        {
+          "description": "Pallet",
+          "qty": 80,
+          "unit_price": 600,
+          "amount": 48000
+        }
+      ],
+      "subtotal": 48000,
+      "discount_amount": null,
+      "tax_amount": 8640,
+      "total": 56640,
+      "advance_paid": null,
+      "balance_due": null,
+      "bank_account": "TEST-ACCT-0003",
+      "prices_include_tax": false,
+      "unreadable_fields": []
+    },
+    "INV_21.pdf": {
+      "vendor_name": "Copperleaf Industrial (Fictional)",
+      "vendor_tax_id": "00TESTV050000",
+      "invoice_number": "CL-1171",
+      "invoice_date": "2026-12-12",
+      "po_number": "PO-2020",
+      "lines": [
+        {
+          "description": "Hand trolley",
+          "qty": 15,
+          "unit_price": 2500,
+          "amount": 37500
+        }
+      ],
+      "subtotal": 37500,
+      "discount_amount": null,
+      "tax_amount": 6750,
+      "total": 44250,
+      "advance_paid": null,
+      "balance_due": null,
+      "bank_account": "TEST-ACCT-0005",
+      "prices_include_tax": false,
+      "unreadable_fields": []
+    },
+    "INV_23.pdf": {
+      "vendor_name": "Zentra Office Supplies (Fictional)",
+      "vendor_tax_id": "00TESTV010000",
+      "invoice_number": "ZEN/0920",
+      "invoice_date": "2026-12-15",
+      "po_number": "PO-2001",
+      "lines": [
+        {
+          "description": "Office chair",
+          "qty": 100,
+          "unit_price": 500,
+          "amount": 50000
+        },
+        {
+          "description": "Desk lamp",
+          "qty": 40,
+          "unit_price": 250,
+          "amount": null
+        }
+      ],
+      "subtotal": null,
+      "discount_amount": null,
+      "tax_amount": null,
+      "total": null,
+      "advance_paid": null,
+      "balance_due": null,
+      "bank_account": "TEST-ACCT-0001",
+      "prices_include_tax": false,
+      "unreadable_fields": [
+        "lines[1].amount",
+        "subtotal",
+        "tax_amount",
+        "total"
+      ]
+    }
+  }
+}

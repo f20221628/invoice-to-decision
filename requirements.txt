@@ -1,0 +1,7 @@
+google-genai
+streamlit
+pydantic
+pandas
+openpyxl
+pypdfium2
+python-dotenv
